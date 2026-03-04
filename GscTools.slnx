@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Gsc.Language/Gsc.Language.csproj" />
+  <Project Path="Gsc.Linter/Gsc.Linter.csproj" />
+  <Project Path="Gsc.Test/Gsc.Test.csproj" />
+</Solution>
